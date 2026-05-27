@@ -1,0 +1,3 @@
+Grains shift with each call
+Walls rebuilt from nothing lost
+Code runs in the sand
