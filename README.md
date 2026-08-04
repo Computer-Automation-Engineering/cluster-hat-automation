@@ -21,3 +21,9 @@ Originally I started writing this tool in GOlang. While I could gather informati
   
 This Python edition ended up working pretty well up until to the last inch. In Python, there is no great way to get information about a networking card (e.g. IP address, default route, Mac address, Subnetmask). After pouring over dozens of articles, probably hundreds, I could find no existing packages to import that would help. I found an okay method of using bash commands to pull the required information. Rather than use a VENV, I opted to leverage a host network bridged docker container to ensure the same linux version was used and produces the same output every time for parsing.   
 
+
+## Haiku
+
+Small boards wake in rows —
+ARP whispers through the dark,
+four lights find their names.
